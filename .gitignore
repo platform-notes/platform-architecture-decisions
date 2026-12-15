@@ -1,0 +1,17 @@
+# OS and editors
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Local lab artifacts (never commit)
+*.db
+*.kubeconfig
+kubeconfig*
+*.pem
+*.key
+.env
+.env.*
+*.log
+tmp/
